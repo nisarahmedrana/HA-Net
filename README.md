@@ -26,4 +26,4 @@ The repository includes detailed instructions to replicate the experiments from 
 ## Citation
 If you use this repository in your research, please cite the following paper:
 
-Aslam, Muhammad Azeem, Asim Naveed, Nisar Ahmed, and Zhang Ke. "Hybrid Attention Network for Accurate Breast Tumor Segmentation in Ultrasound Images." arXiv preprint arXiv:2506.16592 (2025).
+Aslam, Muhammad Azeem, et al. "A hybrid attention network for accurate breast tumor segmentation in ultrasound images." Scientific Reports 15.1 (2025): 39633.
